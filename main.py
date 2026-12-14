@@ -9,7 +9,7 @@ from pathlib import Path
 
 APOLOGY = "Sorry -- I left on time,"
 HIDING_PARTY = "then my keys, wallet, and dignity"
-PUNCHLINE = "took turns hiding from me."
+PUNCHLINE = "took turns hiding from me at the door."
 
 FULL_EXCUSE = f"{APOLOGY} {HIDING_PARTY} {PUNCHLINE}"
 
